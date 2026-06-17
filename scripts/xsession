@@ -1,0 +1,6 @@
+#!/bin/sh
+
+# Intercept "i3" session to run LXQt + i3 wrapper instead
+if [ "$DESKTOP_SESSION" = "i3" ] || [ "$DESKTOP_SESSION" = "lxqt-i3" ]; then
+    exec /home/roubs/.local/bin/lxqt-i3-session
+fi

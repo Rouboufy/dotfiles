@@ -1,0 +1,30 @@
+#!/bin/sh
+
+# LXQt backend services for i3
+# Manages: notifications, policykit, power management
+# Does NOT start lxqt-globalkeysd (would conflict with i3 shortcuts)
+
+export XDG_CURRENT_DESKTOP="LXQt"
+export QT_QPA_PLATFORMTHEME=lxqt
+export XDG_MENU_PREFIX="lxqt-"
+
+mkdir -p "$HOME/Desktop"
+
+# Set wallpaper to hide SDDM's background
+xwallpaper --zoom "$HOME/Pictures/wallhaven-yq8k2d_1920x1200.png"
+
+# Start LXQt backend services (no globalkeysd — i3 handles its own shortcuts)
+lxqt-notificationd &
+PID_NOTIFY=$!
+lxqt-policykit-agent &
+PID_POLKIT=$!
+lxqt-powermanagement &
+PID_POWER=$!
+
+# Start i3 (foreground — session lives as long as i3 runs)
+i3
+
+# When i3 exits, kill LXQt services so session ends cleanly
+kill $PID_NOTIFY $PID_POLKIT $PID_POWER 2>/dev/null
+wait
+exit 0
