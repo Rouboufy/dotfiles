@@ -20,39 +20,17 @@ link() {
 
 echo "Installing dotfiles..."
 
-# Sway
-link "config/sway/config" ".config/sway/config"
-link "config/sway/status-wrapper.py" ".config/sway/status-wrapper.py"
-link "config/sway/wallpaper.conf" ".config/sway/wallpaper.conf"
-
-# i3
-link "config/i3/config" ".config/i3/config"
-link "config/i3/status-wrapper.py" ".config/i3/status-wrapper.py"
-link "config/i3/rofi-network-manager.py" ".config/i3/rofi-network-manager.py"
-
-# Rofi
-link "config/rofi/config.rasi" ".config/rofi/config.rasi"
-link "config/rofi/i3bar-theme.rasi" ".config/rofi/i3bar-theme.rasi"
-
 # Alacritty
-link "config/alacritty/alacritty.toml" ".config/alacritty/alacritty.toml"
+if input("Do you want want to setup alacritty y/n ?") == y:
+    link "config/alacritty/alacritty.toml" ".config/alacritty/alacritty.toml"
+fi
 
-# LXQt
-for f in "$DOTFILES"/config/lxqt/*.conf; do
-    link "config/lxqt/$(basename "$f")" ".config/lxqt/$(basename "$f")"
-done
-
-# Scripts
-link "scripts/lxqt-i3-session" ".local/bin/lxqt-i3-session"
 
 # Shell
 link "shell/bashrc" ".bashrc"
 link "shell/bash_profile" ".bash_profile"
 
-# Wallpapers
-mkdir -p "$HOME/wallpapers"
-for f in "$DOTFILES"/wallpapers/*; do
-    cp -n "$f" "$HOME/wallpapers/" 2>/dev/null || true
-done
+#Nvim
+link "config/nvim" ".config/nvim"
 
-echo "Done! Restart your compositor to apply changes."
+echo "Done!
