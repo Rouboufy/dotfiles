@@ -21,16 +21,21 @@ link() {
 echo "Installing dotfiles..."
 
 # Alacritty
-if input("Do you want want to setup alacritty y/n ?") == y:
-    link "config/alacritty/alacritty.toml" ".config/alacritty/alacritty.toml"
-fi
-
+read -n1 -p "Do you want to setup alacritty ? [y/n]" doit
+case $doit in
+    y|Y) echo link "config/alacritty/alacritty.toml" ".config/alacritty/alacritty.toml";;
+    n|N) continue ;;
+    *)  break 
+esac
 
 # Shell
-link "shell/bashrc" ".bashrc"
-link "shell/bash_profile" ".bash_profile"
+# link "shell/bashrc" ".bashrc"
+# link "shell/bash_profile" ".bash_profile"
 
 #Nvim
 link "config/nvim" ".config/nvim"
+#
+# emacs setup
+link "config/emacs" ".config/emacs"
 
-echo "Done!
+echo "Done!"
