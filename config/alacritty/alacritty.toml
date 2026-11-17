@@ -6,7 +6,7 @@ x = 6
 
 [font]
 # normal = { family = "JetBrainsMono Nerd Font Propo", style = "Regular" }
-normal = { family = "Iosevka Nerd Font Propo", style = "Regular" }
+normal = { family = "IosevkaTerm Nerd Font Mono", style = "Regular" }
 # size = 20
 size = 14
 

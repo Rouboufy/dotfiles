@@ -21,12 +21,14 @@ link() {
 echo "Installing dotfiles..."
 
 # Alacritty
-read -n1 -p "Do you want to setup alacritty ? [y/n]" doit
+printf 'Do you want to setup alacritty ? [y/n] '
+read -r doit
 case $doit in
-    y|Y) echo link "config/alacritty/alacritty.toml" ".config/alacritty/alacritty.toml";;
-    n|N) continue ;;
-    *)  break 
+    y|Y) link "config/alacritty/alacritty.toml" ".config/alacritty/alacritty.toml" ;;
 esac
+
+# Foot
+link "config/foot/foot.ini" ".config/foot/foot.ini"
 
 # Shell
 # link "shell/bashrc" ".bashrc"

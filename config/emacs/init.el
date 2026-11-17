@@ -11,7 +11,7 @@
       initial-scratch-message nil
       custom-file (expand-file-name "custom.el" user-emacs-directory))
 (setq-default indent-tabs-mode nil tab-width 4)
-(add-to-list 'default-frame-alist '(font . "Fira Code-18"))
+(add-to-list 'default-frame-alist '(font . "IosevkaTerm NFM-18"))
 (column-number-mode 1)
 (show-paren-mode 1)
 (global-display-line-numbers-mode 1)
