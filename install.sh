@@ -30,6 +30,9 @@ esac
 # Foot
 link "config/foot/foot.ini" ".config/foot/foot.ini"
 
+# Sway status line
+link "config/sway/status.sh" ".config/sway/status.sh"
+
 # Shell
 # link "shell/bashrc" ".bashrc"
 # link "shell/bash_profile" ".bash_profile"
