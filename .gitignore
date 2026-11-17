@@ -1,3 +1,14 @@
 *.bak
 __pycache__/
 *.pyc
+
+# Emacs runtime state (generated at startup)
+config/emacs/eln-cache/
+config/emacs/auto-save-list/
+config/emacs/backups/
+config/emacs/eshell/
+config/emacs/history
+config/emacs/places
+config/emacs/ido.last
+config/emacs/smex-items
+config/emacs/*.elc

@@ -1,0 +1,48 @@
+smex/smex.el	https://github.com/nonsequitur/smex/blob/master/smex.el
+ido-completing-read+/ido-completing-read+.el	https://github.com/DarwinAwardWinner/ido-completing-read-plus/blob/main/ido-completing-read%2B.el
+gruber-darker-theme/gruber-darker-theme.el	https://github.com/rexim/gruber-darker-theme/blob/master/gruber-darker-theme.el
+move-text/move-text.el	https://github.com/emacsfodder/move-text/blob/master/move-text.el
+paredit/paredit.el	https://github.com/emacsmirror/paredit/blob/master/paredit.el
+simpc-mode/simpc-mode.el	https://github.com/rexim/simpc-mode/blob/master/simpc-mode.el
+multiple-cursors/mc-cycle-cursors.el	https://github.com/magnars/multiple-cursors.el/blob/master/mc-cycle-cursors.el
+multiple-cursors/mc-edit-lines.el	https://github.com/magnars/multiple-cursors.el/blob/master/mc-edit-lines.el
+multiple-cursors/mc-hide-unmatched-lines-mode.el	https://github.com/magnars/multiple-cursors.el/blob/master/mc-hide-unmatched-lines-mode.el
+multiple-cursors/mc-mark-more.el	https://github.com/magnars/multiple-cursors.el/blob/master/mc-mark-more.el
+multiple-cursors/mc-mark-pop.el	https://github.com/magnars/multiple-cursors.el/blob/master/mc-mark-pop.el
+multiple-cursors/mc-separate-operations.el	https://github.com/magnars/multiple-cursors.el/blob/master/mc-separate-operations.el
+multiple-cursors/multiple-cursors-core.el	https://github.com/magnars/multiple-cursors.el/blob/master/multiple-cursors-core.el
+multiple-cursors/multiple-cursors.el	https://github.com/magnars/multiple-cursors.el/blob/master/multiple-cursors.el
+multiple-cursors/rectangular-region-mode.el	https://github.com/magnars/multiple-cursors.el/blob/master/rectangular-region-mode.el
+company/LICENSE	https://github.com/company-mode/company-mode/blob/master/LICENSE
+company/company-abbrev.el	https://github.com/company-mode/company-mode/blob/master/company-abbrev.el
+company/company-bbdb.el	https://github.com/company-mode/company-mode/blob/master/company-bbdb.el
+company/company-capf.el	https://github.com/company-mode/company-mode/blob/master/company-capf.el
+company/company-childframe.el	https://github.com/company-mode/company-mode/blob/master/company-childframe.el
+company/company-clang.el	https://github.com/company-mode/company-mode/blob/master/company-clang.el
+company/company-cmake.el	https://github.com/company-mode/company-mode/blob/master/company-cmake.el
+company/company-css.el	https://github.com/company-mode/company-mode/blob/master/company-css.el
+company/company-dabbrev-code.el	https://github.com/company-mode/company-mode/blob/master/company-dabbrev-code.el
+company/company-dabbrev.el	https://github.com/company-mode/company-mode/blob/master/company-dabbrev.el
+company/company-etags.el	https://github.com/company-mode/company-mode/blob/master/company-etags.el
+company/company-files.el	https://github.com/company-mode/company-mode/blob/master/company-files.el
+company/company-gtags.el	https://github.com/company-mode/company-mode/blob/master/company-gtags.el
+company/company-ispell.el	https://github.com/company-mode/company-mode/blob/master/company-ispell.el
+company/company-keywords.el	https://github.com/company-mode/company-mode/blob/master/company-keywords.el
+company/company-nxml.el	https://github.com/company-mode/company-mode/blob/master/company-nxml.el
+company/company-oddmuse.el	https://github.com/company-mode/company-mode/blob/master/company-oddmuse.el
+company/company-semantic.el	https://github.com/company-mode/company-mode/blob/master/company-semantic.el
+company/company-template.el	https://github.com/company-mode/company-mode/blob/master/company-template.el
+company/company-tempo.el	https://github.com/company-mode/company-mode/blob/master/company-tempo.el
+company/company-tng.el	https://github.com/company-mode/company-mode/blob/master/company-tng.el
+company/company-yasnippet.el	https://github.com/company-mode/company-mode/blob/master/company-yasnippet.el
+company/company.el	https://github.com/company-mode/company-mode/blob/master/company.el
+magit	https://github.com/magit/magit.git	659f89955cf60fe3d4326d881c412df06c69680d
+transient	https://github.com/magit/transient.git	0cacc84ff0c7df126e194666ff8b8a1e6082e796
+with-editor	https://github.com/magit/with-editor.git	3218d480d2c2258835c57f1200afead7f143f3ad
+compat	https://github.com/emacs-compat/compat.git	90880f81419577e1d3f68424d2a3adf31e6d663e
+cond-let	https://github.com/tarsius/cond-let.git	09292a77001434f59ab55c775dec2b98cb18d028
+llama	https://github.com/tarsius/llama.git	6850d0c91b629da14fdff2300c222289d1a0029a
+seq	https://github.com/emacs-straight/seq.git	da86da9bf111f68fb81efd466d76d53af5aebc00
+yasnippet	https://github.com/joaotavora/yasnippet.git	c1e6ff23e9af16b856c88dfaab9d3ad7b746ad37
+memoize/memoize.el	https://github.com/skeeto/emacs-memoize/blob/master/memoize.el
+posframe/posframe.el	https://github.com/tumashu/posframe/blob/master/posframe.el

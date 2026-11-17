@@ -32,10 +32,10 @@ esac
 # link "shell/bashrc" ".bashrc"
 # link "shell/bash_profile" ".bash_profile"
 
-#Nvim
+# Nvim
 link "config/nvim" ".config/nvim"
-#
-# emacs setup
-link "config/emacs" ".config/emacs"
+
+# Emacs
+link "config/emacs" ".emacs.d"
 
 echo "Done!"
