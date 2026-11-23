@@ -1,0 +1,2 @@
+;;; -*- coding: utf-8; mode: lisp-data -*-
+(("/home/roubs/42/Pac-man/src/rendering.py" . 707) ("/home/roubs/42/Pac-man/src/player.py" . 2507) ("/home/roubs/.emacs.d/ido.last" . 1670) ("/home/roubs/42/Pac-man/src/pacman.py" . 2297) ("/home/roubs/42/Pac-man/src/input.py" . 1753))
