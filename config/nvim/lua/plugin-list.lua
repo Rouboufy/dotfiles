@@ -9,6 +9,7 @@ return {
     "rionnwastaken/telescope-pydoc.nvim",
     { "ThePrimeagen/harpoon", branch = "harpoon2" },
     "folke/tokyonight.nvim",
+    "blazkowolf/gruber-darker.nvim",
     "nvim-lualine/lualine.nvim",
     "brenoprata10/nvim-highlight-colors",
     "tpope/vim-fugitive",
