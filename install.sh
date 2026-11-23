@@ -40,6 +40,9 @@ link "config/sway/status.sh" ".config/sway/status.sh"
 # Nvim
 link "config/nvim" ".config/nvim"
 
+# Native Gruber Darker colorscheme for Omarchy's Neovim theme integration
+link "config/omarchy/themes/gruber-darker/neovim.lua" ".config/omarchy/themes/gruber-darker/neovim.lua"
+
 # Emacs
 link "config/emacs" ".emacs.d"
 
