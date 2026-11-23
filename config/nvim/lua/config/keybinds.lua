@@ -43,8 +43,8 @@ vim.keymap.set("n", "<leader>x", "<cmd>!chmod +x %<CR>", { silent = true })
 vim.keymap.set('n', '<leader>y', '<Plug>OSCYankOperator')
 vim.keymap.set('v', '<leader>y', '<Plug>OSCYankVisual')
 
--- open a term in the bottom split
-vim.keymap.set({ "n", "t" }, "<leader>t", function()
+-- Toggle the bottom terminal without delaying spaces typed in terminal mode.
+local function toggle_terminal()
     -- Check if any window in the current tab is already displaying a terminal
     for _, win in ipairs(vim.api.nvim_tabpage_list_wins(0)) do
         local buf = vim.api.nvim_win_get_buf(win)
@@ -56,7 +56,10 @@ vim.keymap.set({ "n", "t" }, "<leader>t", function()
 
     -- Otherwise, open a new terminal at the bottom (15 lines tall)
     vim.cmd("botright 15split | term")
-end)
+    vim.cmd("startinsert")
+end
+
+vim.keymap.set({ "n", "t" }, "<C-t>", toggle_terminal, { desc = "Toggle terminal" })
 
 -- reload without exiting vim
 vim.keymap.set("n", "<leader>rl", "<cmd>source ~/.config/nvim/init.lua<cr>")

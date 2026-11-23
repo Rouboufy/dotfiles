@@ -46,3 +46,4 @@ seq	https://github.com/emacs-straight/seq.git	da86da9bf111f68fb81efd466d76d53af5
 yasnippet	https://github.com/joaotavora/yasnippet.git	c1e6ff23e9af16b856c88dfaab9d3ad7b746ad37
 memoize/memoize.el	https://github.com/skeeto/emacs-memoize/blob/master/memoize.el
 posframe/posframe.el	https://github.com/tumashu/posframe/blob/master/posframe.el
+evil	https://github.com/emacs-evil/evil.git	162a94cbce4f2c09fa7dd6bd8ca56080cb0ab63b (1.14.2)

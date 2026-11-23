@@ -4,12 +4,15 @@ Start normally with `emacs`. Configuration: `~/.emacs.d/init.el`.
 Based on the core editing packages in https://github.com/rexim/dotfiles/blob/master/.emacs.
 
 Gruber Darker, Ido/Smex, multiple-cursors, Company, Magit, Paredit,
-Yasnippet, move-text and simpc-mode are installed locally in `vendor/`.
+Yasnippet, move-text, simpc-mode and Evil are installed locally in `vendor/`.
 Dependencies and generated autoloads are included. Startup requires no network.
 Upstream sources are recorded in `vendor/SOURCES.txt`; these local copies do
 not update automatically. Personal snippets go in `snippets/`.
 
-This uses standard Emacs keys. `C-` means Control; `M-` means Alt.
+Evil enables Vim-style editing by default: `i` enters Insert mode, `Esc`
+returns to Normal mode, `v` selects text, and `:w` / `:q` save / quit.
+Use `u` to undo and `C-r` to redo. `C-z` toggles Emacs-style editing for a buffer.
+Standard Emacs shortcuts remain available. `C-` means Control; `M-` means Alt.
 
 | Key | Action |
 | --- | --- |

@@ -27,6 +27,11 @@
 (savehist-mode 1)
 (save-place-mode 1)
 
+;; Vim-style modal editing; use Emacs' built-in undo/redo.
+(setq evil-undo-system 'undo-redo)
+(require 'evil)
+(evil-mode 1)
+
 ;; File/buffer selection and M-x, as in Tsoding's config.
 (require 'ido-completing-read+)
 (ido-mode 1)
