@@ -5,7 +5,7 @@
     nixpkgs.url = "nixpkgs/nixos-unstable";
     home-manager = {
       url = "github:nix-community/home-manager";
-      input.nixpkgs.follows = "nixpkgs";
+      inputs.nixpkgs.follows = "nixpkgs";
     };
   };
 
@@ -18,6 +18,7 @@
         {
           home-manager = {
             useGlobalPkgs = true;
+            useUserPackages = true;
             users.roubs = import ./home.nix;
             backupFileExtension = "backup";
           };

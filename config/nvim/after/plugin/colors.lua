@@ -6,7 +6,7 @@ local previous
 
 local function apply_theme()
     if vim.fn.filereadable(theme_file) == 0 then
-        if not previous then vim.cmd.colorscheme("tokyonight") end
+        if not previous then vim.cmd.colorscheme("nord") end
         return
     end
     local source = table.concat(vim.fn.readfile(theme_file), "\n")
@@ -40,7 +40,7 @@ local function apply_theme()
     end)
     if not ok then
         vim.notify("Could not load Omarchy theme: " .. tostring(err), vim.log.levels.WARN)
-        if not previous then vim.cmd.colorscheme("tokyonight") end
+        if not previous then vim.cmd.colorscheme("nord") end
     end
 end
 

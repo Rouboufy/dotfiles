@@ -1,9 +1,25 @@
-{config, pkgs, ...}:
+{ config, pkgs, ... }:
 
+let
+  dotfiles = "${config.home.homeDirectory}/dotfiles";
+  link = path: config.lib.file.mkOutOfStoreSymlink "${dotfiles}/${path}";
+in
 {
   home.username = "roubs";
   home.homeDirectory = "/home/roubs";
-  home.stateVerion = "26.11";
+  home.stateVersion = "26.11";
+
+  # Symlink mutable configs directly from ~/dotfiles (outside the Nix store
+  # so edits apply immediately without rebuilding).
+  xdg.configFile = {
+    "nvim".source = link "config/nvim";
+    "alacritty/alacritty.toml".source = link "config/alacritty/alacritty.toml";
+  };
+
+  home.file = {
+    ".emacs.d".source = link "config/emacs";
+    "Walls".source = link "wallpapers";
+  };
   fonts.fontconfig.enable = true;
   programs.fish.enable = true;
   programs.neovim.enable = true;
@@ -42,6 +58,7 @@
     # Fonts
     nerd-fonts.jetbrains-mono
     nerd-fonts.fira-code
+    nerd-fonts.iosevka-term
     noto-fonts
     noto-fonts-cjk-sans
 

@@ -17,4 +17,5 @@ return {
     "ojroques/vim-oscyank",
     "lukas-reineke/indent-blankline.nvim",
     "captbaritone/better-indent-support-for-php-with-html",
+    "gbprod/nord.nvim",
 }
