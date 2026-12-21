@@ -27,8 +27,6 @@ local function ensure(spec)
     end
 end
 
-M.ensure = ensure
-
 function M.setup()
     for _, spec in ipairs(require("plugin-list")) do
         ensure(spec)

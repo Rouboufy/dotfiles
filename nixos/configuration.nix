@@ -15,6 +15,7 @@
   # Networking
   networking.hostName = "nixos-msi";
   networking.networkmanager.enable = true;
+  networking.firewall.enable = true;
 
   # Locale & Timezone (matched from your Arch setup)
   time.timeZone = "Asia/Tokyo";
@@ -42,6 +43,7 @@
     pulse.enable = true;
   };
 
+  services.displayManager.ly.enable = true;
   # Hyprland + XDG portals
   programs.hyprland = {
     enable = true;
